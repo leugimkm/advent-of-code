@@ -12,7 +12,7 @@ def _prev(data):
     return t
 
 
-def _parse_data(data):
+def _parse(data):
     data = _prev(data)
     t = []
     for line in data:
@@ -28,7 +28,7 @@ def _parse_data(data):
 
 def part_one(data):
     N = 20
-    data = _parse_data(data)
+    data = _parse(data)
     ms = [0] * len(data)
     for _ in range(N):
         for i, m in enumerate(data):
@@ -46,7 +46,7 @@ def part_one(data):
 
 def part_two(data):
     N = 10_000
-    data = _parse_data(data)
+    data = _parse(data)
     mod = 1
     for x in data:
         mod *= x[2]

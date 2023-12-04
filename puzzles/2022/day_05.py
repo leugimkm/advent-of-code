@@ -1,6 +1,6 @@
 
 
-def _parse_data(data):
+def _parse(data):
     sep = data.index("") - 1
     crates = list(map(list, zip(*reversed(
         [list(x[1::4]) for x in data[:sep]]
@@ -14,7 +14,7 @@ def _parse_data(data):
 
 
 def part_one(data):
-    t, c = _parse_data(data)
+    t, c = _parse(data)
     for x, y, z in c:
         for _ in range(x):
             t[z-1].append(t[y-1].pop())
@@ -22,7 +22,7 @@ def part_one(data):
 
 
 def part_two(data):
-    t, c = _parse_data(data)
+    t, c = _parse(data)
     for x, y, z in c:
         if x == 1:
             t[z-1].append(t[y-1].pop())

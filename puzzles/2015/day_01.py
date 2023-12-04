@@ -1,18 +1,16 @@
 
 
-def _parse_data(data):
+def _parse(data):
     return data[0]
 
 
 def part_one(data):
-    data = _parse_data(data)
-    return sum(1 if c == "(" else -1 for c in data)
+    return sum(1 if c == "(" else -1 for c in _parse(data))
 
 
 def part_two(data):
-    data = _parse_data(data)
     k = 0
-    for i, c in enumerate(data, 1):
+    for i, c in enumerate(_parse(data), 1):
         k = k + 1 if c == "(" else k - 1
         if k < 0:
             return i

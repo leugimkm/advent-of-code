@@ -1,6 +1,6 @@
 
 
-def _parse_data(data):
+def _parse(data):
     return data[0]
 
 
@@ -21,25 +21,23 @@ def g(h, p):
 
 
 def part_one(data):
-    data = _parse_data(data)
     x = y = 0
     h = {}
     g(h, (x, y))
-    for c in data:
+    for c in _parse(data):
         x, y = f(c, (x, y))
         g(h, (x, y))
     return len(h)
 
 
 def part_two(data):
-    data = _parse_data(data)
     x = y = 0
     a = b = 0
     h = {}
     g(h, (x, y))
     g(h, (a, b))
     m = True
-    for c in data:
+    for c in _parse(data):
         if m:
             x, y = f(c, (x, y))
             g(h, (x, y))

@@ -1,5 +1,5 @@
 
-def _parse_data(data):
+def _parse(data):
     t = []
     s = 0
     for x in data:
@@ -13,13 +13,11 @@ def _parse_data(data):
 
 
 def part_one(data):
-    data = _parse_data(data)
-    return max(data)
+    return max(_parse(data))
 
 
 def part_two(data):
-    data = _parse_data(data)
-    return sum(sorted(data)[-3:])
+    return sum(sorted(_parse(data))[-3:])
 
 
 def alt_sol(filename):

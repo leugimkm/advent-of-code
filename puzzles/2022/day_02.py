@@ -1,15 +1,14 @@
 
 
-def _parse_data(data):
+def _parse(data):
     return [line.split() for line in data]
 
 
 def part_one(data):
-    data = _parse_data(data)
     s = 0
     d = {0: 3, 1: 6, 2: 0}
     a, b = "ABC", "XYZ"
-    for e, p in data:
+    for e, p in _parse(data):
         i = a.index(e)
         j = b.index(p)
         s += d[(j - i) % 3] + (j + 1)
@@ -17,11 +16,10 @@ def part_one(data):
 
 
 def part_two(data):
-    data = _parse_data(data)
     s = 0
     a, b = "ABC", "XYZ"
     d = {0: 0, 1: 3, 2: 6}
-    for e, p in data:
+    for e, p in _parse(data):
         i = a.index(e)
         j = b.index(p)
         s += d[j] + 1

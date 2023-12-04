@@ -1,6 +1,6 @@
 
 
-def _parse_data(data):
+def _parse(data):
     pwd, d = [], {}
     for line in data:
         if line.startswith("$ cd"):
@@ -20,12 +20,12 @@ def _parse_data(data):
 
 
 def part_one(data):
-    data = _parse_data(data)
+    data = _parse(data)
     return sum(x for x in data.values() if x <= 100_000)
 
 
 def part_two(data):
-    data = _parse_data(data)
+    data = _parse(data)
     total = data["/"]
     r = 70_000_000 - 30_000_000
     t = []

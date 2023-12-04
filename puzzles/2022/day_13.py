@@ -1,6 +1,6 @@
 
 
-def _parse_data(data):
+def _parse_one(data):
     t, tmp = [], []
     for row in data:
         if row:
@@ -12,7 +12,7 @@ def _parse_data(data):
     return t
 
 
-def _parse_data_two(data):
+def _parse_two(data):
     return [eval(row) for row in data if row]
 
 
@@ -33,7 +33,7 @@ def f(x, y):
 
 
 def part_one(data):
-    data = _parse_data(data)
+    data = _parse_one(data)
     t = 0
     for i, (l, r) in enumerate(data, 1):
         l, r = eval(l), eval(r)
@@ -43,7 +43,7 @@ def part_one(data):
 
 
 def part_two(data):
-    data = _parse_data_two(data)
+    data = _parse_two(data)
     idx2, idx6 = 1, 2
     for p in data:
         if f(p, [[2]]) < 0:

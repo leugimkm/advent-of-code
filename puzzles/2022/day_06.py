@@ -1,11 +1,11 @@
 
 
-def _parse_data(data):
+def _parse(data):
     return data[0]
 
 
 def part_one(data):
-    data = _parse_data(data)
+    data = _parse(data)
     k = 0
     for i in range(len(data)):
         if len(set(data[i:i+4])) == 4:
@@ -15,7 +15,7 @@ def part_one(data):
 
 
 def part_two(data):
-    data = _parse_data(data)
+    data = _parse(data)
     k = 0
     for i in range(len(data)):
         if len(set(data[i:i+14])) == 14:

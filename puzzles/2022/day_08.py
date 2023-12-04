@@ -1,11 +1,11 @@
 
 
-def _parse_data(data):
+def _parse(data):
     return [[int(x)  for x in line] for line in data]
 
 
 def part_one(data):
-    t = _parse_data(data)
+    t = _parse(data)
     k = 0
     for i in range(len(t)):
         for j in range(len(t[i])):
@@ -21,7 +21,7 @@ def part_one(data):
 
 
 def part_two(data):
-    t = _parse_data(data)
+    t = _parse(data)
     k = 0
     for i in range(len(t)):
         for j in range(len(t[i])):
