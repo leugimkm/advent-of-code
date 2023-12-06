@@ -7,3 +7,4 @@
 - [Day 03: Gear Ratios](readmes/03.md) ([view solution](day_03.py))
 - [Day 04: Scratchcards](readmes/04.md) ([view solution](day_04.py))
 - [Day 05: If You Give A Seed A Fertilizer](readmes/05.md) ([view solution](day_05.py))
+- [Day 06: Wait For It](readmes/06.md) ([view solution](day_06.py))
