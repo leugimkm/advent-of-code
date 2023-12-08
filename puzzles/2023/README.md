@@ -9,3 +9,4 @@
 - [Day 05: If You Give A Seed A Fertilizer](readmes/05.md) ([view solution](day_05.py))
 - [Day 06: Wait For It](readmes/06.md) ([view solution](day_06.py))
 - [Day 07: Camel Cards](readmes/07.md) ([view solution](day_07.py))
+- [Day 08: Haunted Wasteland](readmes/08.md) ([view solution](day_08.py))
