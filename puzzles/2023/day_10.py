@@ -44,39 +44,34 @@ def part_two(data):
     while q:
         r, c = q.popleft()
         ch = grid[r][c]
-
         if r > 0 and ch in "S|JL" and grid[r - 1][c] in "|7F" and (r - 1, c) not in loop:
             loop.add((r - 1, c))
             q.append((r - 1, c))
             if ch == "S":
                 maybe_s &= {"|", "J", "L"}
-        
         if r < len(grid) - 1 and ch in "S|7F" and grid[r + 1][c] in "|JL" and (r + 1, c) not in loop:
             loop.add((r + 1, c))
             q.append((r + 1, c))
             if ch == "S":
                 maybe_s &= {"|", "7", "F"}
-
         if c > 0 and ch in "S-J7" and grid[r][c - 1] in "-LF" and (r, c - 1) not in loop:
             loop.add((r, c - 1))
             q.append((r, c - 1))
             if ch == "S":
                 maybe_s &= {"-", "J", "7"}
-
         if c < len(grid[r]) - 1 and ch in "S-LF" and grid[r][c + 1] in "-J7" and (r, c + 1) not in loop:
             loop.add((r, c + 1))
             q.append((r, c + 1))
             if ch == "S":
                 maybe_s &= {"-", "L", "F"}
-
     assert len(maybe_s) == 1
     (S,) = maybe_s
-
     grid = [row.replace("S", S) for row in grid]
-    grid = ["".join(ch if (r, c) in loop else "." for c, ch in enumerate(row)) for r, row in enumerate(grid)]
-
+    grid = [
+        "".join(ch if (r, c) in loop else "."
+        for c, ch in enumerate(row)) for r, row in enumerate(grid)
+    ]
     outside = set()
-
     for r, row in enumerate(grid):
         within = False
         up = None
