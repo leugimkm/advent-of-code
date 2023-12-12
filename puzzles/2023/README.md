@@ -12,3 +12,4 @@
 - [Day 08: Haunted Wasteland](readmes/08.md) ([view solution](day_08.py))
 - [Day 09: Mirage Maintenance](readmes/09.md) ([view solution](day_09.py))
 - [Day 10: Pipe Maze](readmes/10.md) ([view solution](day_10.py))
+- [Day 11: Cosmic Expansion](readmes/11.md) ([view solution](day_11.py))
