@@ -13,3 +13,4 @@
 - [Day 09: Mirage Maintenance](readmes/09.md) ([view solution](day_09.py))
 - [Day 10: Pipe Maze](readmes/10.md) ([view solution](day_10.py))
 - [Day 11: Cosmic Expansion](readmes/11.md) ([view solution](day_11.py))
+- [Day 12: Hot Springs](readmes/12.md) ([view solution](day_12.py))
