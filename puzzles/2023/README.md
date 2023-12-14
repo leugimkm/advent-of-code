@@ -15,3 +15,4 @@
 - [Day 11: Cosmic Expansion](readmes/11.md) ([view solution](day_11.py))
 - [Day 12: Hot Springs](readmes/12.md) ([view solution](day_12.py))
 - [Day 13: Point of Incidence](readmes/13.md) ([view solution](day_13.py))
+- [Day 14: Parabolic Reflector Dish](readmes/14.md) ([view solution](day_14.py))
