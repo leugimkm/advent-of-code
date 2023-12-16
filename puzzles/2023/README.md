@@ -17,3 +17,4 @@
 - [Day 13: Point of Incidence](readmes/13.md) ([view solution](day_13.py))
 - [Day 14: Parabolic Reflector Dish](readmes/14.md) ([view solution](day_14.py))
 - [Day 15: Lens Library](readmes/15.md) ([view solution](day_15.py))
+- [Day 16: The Floor Will Be Lava](readmes/16.md) ([view solution](day_16.py))
