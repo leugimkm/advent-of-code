@@ -18,3 +18,4 @@
 - [Day 14: Parabolic Reflector Dish](readmes/14.md) ([view solution](day_14.py))
 - [Day 15: Lens Library](readmes/15.md) ([view solution](day_15.py))
 - [Day 16: The Floor Will Be Lava](readmes/16.md) ([view solution](day_16.py))
+- [Day 17: Clumsy Crucible](readmes/17.md) ([view solution](day_17.py))
