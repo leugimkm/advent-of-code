@@ -1,10 +1,6 @@
 from collections import deque
 
 
-def _parse(data):
-    return data
-
-
 def _f(grid):
     a = [(0, -1, 0, 1)]
     seen = set()
