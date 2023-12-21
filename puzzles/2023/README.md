@@ -21,3 +21,4 @@
 - [Day 17: Clumsy Crucible](readmes/17.md) ([view solution](day_17.py))
 - [Day 18: Lavaduct Lagoon](readmes/18.md) ([view solution](day_18.py))
 - [Day 19: Aplenty](readmes/19.md) ([view solution](day_19.py))
+- [Day 20: Pulse Propagation](readmes/20.md) ([view solution](day_20.py))
