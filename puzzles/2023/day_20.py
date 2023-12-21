@@ -8,13 +8,13 @@ class Module:
         self.name = name
         self.type = type_
         self.outputs = outputs
-        if type_ == "%":
-            self.memory = "off"
-        else:
-            self.memory = {}
+        self.memory = "off" if type_ == "%" else {}
 
     def __repr__(self) -> str:
-        return self.name + "{type=" + self.type + ",outputs=" + ",".join(self.outputs) + ",memory=" + str(self.memory) + "}"
+        return (
+            self.name + "{type=" + self.type + ",outputs=" +
+            ",".join(self.outputs) + ",memory=" + str(self.memory) + "}"
+        )
 
 
 def _parse(data):
@@ -59,7 +59,8 @@ def part_one(data):
                         q.append((module.name, x, outgoing))
             else:
                 module.memory[origin] = pulse
-                outgoing = "lo" if all(x == "hi" for x in module.memory.values()) else "hi"
+                outgoing = "lo" if all(
+                    x == "hi" for x in module.memory.values()) else "hi"
                 for x in module.outputs:
                     q. append((module.name, x, outgoing))
     return (lo * hi)
@@ -67,9 +68,9 @@ def part_one(data):
 
 def part_two(data):
     modules, broadcaster_targets = _parse(data)
-    (feed,) = [name for name, module in modules.items() if "rx" in module.outputs]
+    (feed,) = [n for n, module in modules.items() if "rx" in module.outputs]
     cycle_lenghts = {}
-    seen = {name: 0 for name, module in modules.items() if feed in module.outputs}
+    seen = {n: 0 for n, module in modules.items() if feed in module.outputs}
     presses = 0
     while True:
         presses += 1
@@ -98,6 +99,7 @@ def part_two(data):
                         q.append((module.name, x, outgoing))
             else:
                 module.memory[origin] = pulse
-                outgoing = "lo" if all(x == "hi" for x in module.memory.values()) else "hi"
+                outgoing = "lo" if all(
+                    x == "hi" for x in module.memory.values()) else "hi"
                 for x in module.outputs:
                     q. append((module.name, x, outgoing))
