@@ -23,3 +23,4 @@
 - [Day 19: Aplenty](readmes/19.md) ([view solution](day_19.py))
 - [Day 20: Pulse Propagation](readmes/20.md) ([view solution](day_20.py))
 - [Day 21: Step Counter](readmes/21.md) ([view solution](day_21.py))
+- [Day 22: Sands Slabs](readmes/22.md) ([view solution](day_22.py))
