@@ -25,3 +25,4 @@
 - [Day 21: Step Counter](readmes/21.md) ([view solution](day_21.py))
 - [Day 22: Sands Slabs](readmes/22.md) ([view solution](day_22.py))
 - [Day 23: A Long Walk](readmes/23.md) ([view solution](day_23.py))
+- [Day 24: Never Tell Me The Odds](readmes/24.md) ([view solution](day_24.py))
