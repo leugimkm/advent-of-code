@@ -26,4 +26,4 @@
 - [Day 22: Sands Slabs](readmes/22.md) ([view solution](day_22.py))
 - [Day 23: A Long Walk](readmes/23.md) ([view solution](day_23.py))
 - [Day 24: Never Tell Me The Odds](readmes/24.md) ([view solution](day_24.py))
-- [Day 25: ](readmes/25.md) ([view solution](day_25.py))
+- [Day 25: Snowverload](readmes/25.md) ([view solution](day_25.py))
