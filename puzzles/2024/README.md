@@ -3,3 +3,4 @@
 ## 2024
 
 - [Day 01: Historian Hysteria](readmes/01.md) ([view solution](day_01.py))
+- [Day 02: Red-Nosed Reports](readmes/02.md) ([view solution](day_02.py))
