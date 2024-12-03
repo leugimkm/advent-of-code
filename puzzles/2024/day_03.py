@@ -13,11 +13,10 @@ def part_one(data):
 
 
 def part_two(data):
-    ms = re.findall(
-        r"(mul\((\d{1,3}),(\d{1,3})\)|do\(\)|don't\(\))", _parse(data)
-    )
     r, w = 0, True
-    for m, x, y in ms:
+    for m, x, y in re.findall(
+        r"(mul\((\d{1,3}),(\d{1,3})\)|do\(\)|don't\(\))", _parse(data)
+    ):
         if m == "do()":
             w = True
         elif m == "don't()":
