@@ -6,3 +6,4 @@
 - [Day 02: Red-Nosed Reports](readmes/02.md) ([view solution](day_02.py))
 - [Day 03: Mull It Over](readmes/03.md) ([view solution](day_03.py))
 - [Day 04: Ceres Search](readmes/04.md) ([view solution](day_04.py))
+- [Day 05: Print Queue](readmes/05.md) ([view solution](day_05.py))
