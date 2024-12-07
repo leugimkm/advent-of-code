@@ -7,3 +7,4 @@
 - [Day 03: Mull It Over](readmes/03.md) ([view solution](day_03.py))
 - [Day 04: Ceres Search](readmes/04.md) ([view solution](day_04.py))
 - [Day 05: Print Queue](readmes/05.md) ([view solution](day_05.py))
+- [Day 06: Guard Gallivant](readmes/06.md) ([view solution](day_06.py))
