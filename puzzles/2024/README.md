@@ -8,3 +8,4 @@
 - [Day 04: Ceres Search](readmes/04.md) ([view solution](day_04.py))
 - [Day 05: Print Queue](readmes/05.md) ([view solution](day_05.py))
 - [Day 06: Guard Gallivant](readmes/06.md) ([view solution](day_06.py))
+- [Day 07: Bridge Repair](readmes/07.md) ([view solution](day_07.py))
