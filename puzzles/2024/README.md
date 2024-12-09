@@ -10,3 +10,4 @@
 - [Day 06: Guard Gallivant](readmes/06.md) ([view solution](day_06.py))
 - [Day 07: Bridge Repair](readmes/07.md) ([view solution](day_07.py))
 - [Day 08: Resonant Collinearity](readmes/08.md) ([view solution](day_08.py))
+- [Day 09: Disk Fragmenter](readmes/09.md) ([view solution](day_09.py))
