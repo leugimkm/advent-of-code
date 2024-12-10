@@ -4,9 +4,7 @@ from functools import cmp_to_key
 def _parse(data):
     t, d, w = [], {}, True
     for line in data:
-        if not line:
-            w = False
-            continue
+        if not line: w = False; continue
         if w:
             x, y = map(int, line.split("|"))
             d.update({(x, y): -1, (y, x): 1})
