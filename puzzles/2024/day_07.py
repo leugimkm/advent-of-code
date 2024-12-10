@@ -3,7 +3,7 @@
 def _parse(data):
     return [
         [int(t), [int(x) for x in ns.strip().split()]]
-        for t, ns in (line.strip().split(":") for line in data)
+        for t, ns in (s.strip().split(":") for s in data)
     ]
 
 

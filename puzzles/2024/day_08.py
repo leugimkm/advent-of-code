@@ -11,9 +11,9 @@ def part_one(data):
     g, s = _f(data), set()
     for v in g.values():
         for (r1, c1), (r2, c2) in [
-            (v[i], v[j]) for i in range(len(v)) for j in range(i+1, len(v))
+            (v[i], v[j]) for i in range(len(v)) for j in range(i + 1, len(v))
         ]:
-            s.update({(2* r1-r2, 2*c1-c2), (2*r2-r1, 2*c2-c1)})
+            s.update({(2 * r1 - r2, 2 * c1 - c2), (2 * r2 - r1, 2 * c2 - c1)})
     return len(
         {(r, c) for r, c in s if 0 <= r < len(data) and 0 <= c < len(data[0])}
     )
