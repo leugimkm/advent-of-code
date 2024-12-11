@@ -12,3 +12,4 @@
 - [Day 08: Resonant Collinearity](readmes/08.md) ([view solution](day_08.py))
 - [Day 09: Disk Fragmenter](readmes/09.md) ([view solution](day_09.py))
 - [Day 10: Hoof It](readmes/10.md) ([view solution](day_10.py))
+- [Day 11: Plutonian Pebbles](readmes/11.md) ([view solution](day_11.py))
