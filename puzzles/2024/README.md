@@ -14,3 +14,4 @@
 - [Day 10: Hoof It](readmes/10.md) ([view solution](day_10.py))
 - [Day 11: Plutonian Pebbles](readmes/11.md) ([view solution](day_11.py))
 - [Day 12: Garden Groups](readmes/12.md) ([view solution](day_12.py))
+- [Day 13: Claw Contraption](readmes/13.md) ([view solution](day_13.py))
