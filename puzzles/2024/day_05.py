@@ -3,13 +3,13 @@ from functools import cmp_to_key
 
 def _parse(data):
     t, d, w = [], {}, True
-    for line in data:
-        if not line: w = False; continue
+    for s in data:
+        if not s: w = False; continue
         if w:
-            x, y = map(int, line.split("|"))
+            x, y = map(int, s.split("|"))
             d.update({(x, y): -1, (y, x): 1})
         else:
-            t.append(list(map(int, line.split(","))))
+            t.append(list(map(int, s.split(","))))
     return d, t
 
 
