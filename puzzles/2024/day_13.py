@@ -3,13 +3,12 @@ from re import findall
 
 def _parse(data):
     return [
-        list(map(int, findall(r"\d+", "".join(s))))
+        tuple(map(int, findall(r"\d+", "".join(s))))
         for s in (b.split('\n') for b in '\n'.join(data).split('\n\n'))
     ]
 
 
-def f(ax, ay, bx, by, px, py, k=0):
-    px += k; py += k
+def f(ax, ay, bx, by, px, py):
     for i in range(101):
         for j in range(101):
             if ax*i + bx*j == px and ay*i + by*j == py: return i*3 + j
@@ -17,10 +16,7 @@ def f(ax, ay, bx, by, px, py, k=0):
 
 
 def part_one(data):
-    return sum(
-        f(ax, ay, bx, by, px, py) for ax, ay, bx, by, px, py in _parse(data)
-        if f(ax, ay, bx, by, px, py) != float("inf")
-    )
+    return sum(f(*a) for a in _parse(data) if f(*a) != float("inf"))
 
 
 def part_two(data):
