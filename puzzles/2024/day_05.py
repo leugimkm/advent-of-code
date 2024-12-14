@@ -5,11 +5,8 @@ def _parse(data):
     t, d, w = [], {}, True
     for s in data:
         if not s: w = False; continue
-        if w:
-            x, y = map(int, s.split("|"))
-            d.update({(x, y): -1, (y, x): 1})
-        else:
-            t.append(list(map(int, s.split(","))))
+        if w: x, y = map(int, s.split("|")); d.update({(x, y): -1, (y, x): 1})
+        else: t.append(list(map(int, s.split(","))))
     return d, t
 
 

@@ -5,7 +5,7 @@ def part_one(data):
     ss = list(map(int, data[0].split()))
     for _ in range(25):
         t = []
-        for s in  ss:
+        for s in ss:
             if s == 0: t.append(1)
             elif len(str(s)) % 2 == 0:
                 t.append(int(str(s)[:len(str(s)) // 2]))

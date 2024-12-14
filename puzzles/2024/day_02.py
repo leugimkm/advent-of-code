@@ -2,8 +2,7 @@
 
 def _f(xs):
     for i in range(len(xs) - 1):
-        if not 1 <= abs(xs[i] - xs[i + 1]) <= 3:
-            return False
+        if not 1 <= abs(xs[i] - xs[i + 1]) <= 3: return False
     return xs == sorted(xs) or xs == sorted(xs, reverse=True)
 
 
