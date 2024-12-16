@@ -16,3 +16,4 @@
 - [Day 12: Garden Groups](readmes/12.md) ([view solution](day_12.py))
 - [Day 13: Claw Contraption](readmes/13.md) ([view solution](day_13.py))
 - [Day 14: Restroom Redoubt](readmes/14.md) ([view solution](day_14.py))
+- [Day 15: Warehouse Woes](readmes/15.md) ([view solution](day_15.py))
