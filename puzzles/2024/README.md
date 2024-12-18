@@ -18,3 +18,5 @@
 - [Day 14: Restroom Redoubt](readmes/14.md) ([view solution](day_14.py))
 - [Day 15: Warehouse Woes](readmes/15.md) ([view solution](day_15.py))
 - [Day 16: Reindeer Maze](readmes/16.md) ([view solution](day_16.py))
+- [Day 17: Chronospatial Computer](readmes/17.md) ([view solution](day_17.py))
+- [Day 18: RAM Run](readmes/18.md) ([view solution](day_18.py))
