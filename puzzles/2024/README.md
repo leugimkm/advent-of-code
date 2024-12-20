@@ -20,3 +20,5 @@
 - [Day 16: Reindeer Maze](readmes/16.md) ([view solution](day_16.py))
 - [Day 17: Chronospatial Computer](readmes/17.md) ([view solution](day_17.py))
 - [Day 18: RAM Run](readmes/18.md) ([view solution](day_18.py))
+- [Day 19: Linen Layout](readmes/19.md) ([view solution](day_19.py))
+- [Day 20: Race Condition](readmes/20.md) ([view solution](day_20.py))
