@@ -23,3 +23,4 @@
 - [Day 19: Linen Layout](readmes/19.md) ([view solution](day_19.py))
 - [Day 20: Race Condition](readmes/20.md) ([view solution](day_20.py))
 - [Day 21: Keypad Conundrum](readmes/21.md) ([view solution](day_21.py))
+- [Day 22: Monkey Market](readmes/22.md) ([view solution](day_22.py))
