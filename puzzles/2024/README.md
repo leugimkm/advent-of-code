@@ -26,3 +26,4 @@
 - [Day 22: Monkey Market](readmes/22.md) ([view solution](day_22.py))
 - [Day 23: LAN Party](readmes/23.md) ([view solution](day_23.py))
 - [Day 24: Crossed Wires](readmes/24.md) ([view solution](day_24.py))
+- [Day 25: Code Chronicle](readmes/25.md) ([view solution](day_25.py))
