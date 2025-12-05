@@ -1,14 +1,9 @@
-def _parse(data):
-    return [list(s) for s in data]
-
-
 def _f(g, i, j):
-    c = 0
-    for y in range(max(0, i - 1), min(len(g), i + 2)):
-        for x in range(max(0, j - 1), min(len(g[0]), j + 2)):
-            if g[y][x] == "@":
-                c += 1
-    return c
+    return sum(
+        g[y][x] == "@"
+        for y in range(max(0, i - 1), min(len(g), i + 2))
+        for x in range(max(0, j - 1), min(len(g[0]), j + 2))
+    )
 
 
 def part_one(data):
@@ -19,8 +14,7 @@ def part_one(data):
 
 
 def part_two(data):
-    g = _parse(data)
-    t = 0
+    g, t = [list(s) for s in data], 0
     while True:
         d = [
             (i, j) for i, r in enumerate(g) for j, c in enumerate(r)
