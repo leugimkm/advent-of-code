@@ -11,10 +11,10 @@ def part_one(data):
 def part_two(data):
     r, _ = _parse(data)
     r.sort()
-    m = []
-    for x, y in r:
-        if not m or x > m[-1][1]:
-            m.append([x, y])
+    t, (a, b) = 0, r[0]
+    for x, y in r[1:]:
+        if x > b:
+            t, a, b = t + b - a + 1, x, y
         else:
-            m[-1][1] = max(m[-1][1], y)
-    return sum(y - x + 1 for x, y in m)
+            b = max(b, y)
+    return t + b - a + 1
