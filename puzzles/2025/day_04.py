@@ -8,8 +8,8 @@ def _f(g, i, j):
 
 def part_one(data):
     return sum(
-        1 for i, row in enumerate(data) for j, c in enumerate(row)
-        if c == "@" and _f(data, i, j) <= 4
+        c == "@" and _f(data, i, j) <= 4
+        for i, r in enumerate(data) for j, c in enumerate(r)
     )
 
 
