@@ -7,8 +7,7 @@ def part_one(data):
 
 
 def part_two(data):
-    cols = list(zip(*[s.rstrip("\n") for s in data]))
     t = [[]]
-    for c in cols:
-        t.append([]) if set(c) == {" "} else t[-1].append(c)
+    for s in list(zip(*[s.rstrip("\n") for s in data])):
+        t.append([]) if set(s) == {" "} else t[-1].append(s)
     return sum(eval(g[0][-1].join("".join(c[:-1]) for c in g)) for g in t if g)
