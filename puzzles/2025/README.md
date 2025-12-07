@@ -7,3 +7,4 @@
 - [Day 03: Lobby](readmes/03.md) ([view solution](day_03.py))
 - [Day 04: Printing Department](readmes/04.md) ([view solution](day_04.py))
 - [Day 05: Cafeteria](readmes/05.md) ([view solution](day_05.py))
+- [Day 06: Trash Compactor](readmes/06.md) ([view solution](day_06.py))
