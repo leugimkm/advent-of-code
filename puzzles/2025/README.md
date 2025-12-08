@@ -9,3 +9,4 @@
 - [Day 05: Cafeteria](readmes/05.md) ([view solution](day_05.py))
 - [Day 06: Trash Compactor](readmes/06.md) ([view solution](day_06.py))
 - [Day 07: Laboratories](readmes/07.md) ([view solution](day_07.py))
+- [Day 08: Playground](readmes/08.md) ([view solution](day_08.py))
