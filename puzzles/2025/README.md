@@ -10,4 +10,4 @@
 - [Day 06: Trash Compactor](readmes/06.md) ([view solution](day_06.py))
 - [Day 07: Laboratories](readmes/07.md) ([view solution](day_07.py))
 - [Day 08: Playground](readmes/08.md) ([view solution](day_08.py))
-- [Day 09: ](readmes/09.md) ([view solution](day_09.py))
+- [Day 09: Movie Theater](readmes/09.md) ([view solution](day_09.py))
