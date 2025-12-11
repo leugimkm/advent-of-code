@@ -12,3 +12,4 @@
 - [Day 08: Playground](readmes/08.md) ([view solution](day_08.py))
 - [Day 09: Movie Theater](readmes/09.md) ([view solution](day_09.py))
 - [Day 10: Factory](readmes/10.md) ([view solution](day_10.py))
+- [Day 11: Reactor](readmes/11.md) ([view solution](day_11.py))
