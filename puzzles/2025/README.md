@@ -13,3 +13,4 @@
 - [Day 09: Movie Theater](readmes/09.md) ([view solution](day_09.py))
 - [Day 10: Factory](readmes/10.md) ([view solution](day_10.py))
 - [Day 11: Reactor](readmes/11.md) ([view solution](day_11.py))
+- [Day 12: Christmas Tree Farm](readmes/12.md) ([view solution](day_12.py))
