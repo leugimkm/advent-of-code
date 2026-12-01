@@ -1,4 +1,3 @@
-
 DX = (0, 1, 0, -1)
 DY = (-1, 0, 1, 0)
 
@@ -9,7 +8,7 @@ def _parse(data):
 
 def part_one(data):
     data = _parse(data)
-    d, x, y  = 0, 0, 0
+    d, x, y = 0, 0, 0
     for s in data:
         if s[0] == "L":
             d = (d + 3) % 4
@@ -23,7 +22,7 @@ def part_one(data):
 
 def part_two(data):
     data = _parse(data)
-    d, x, y  = 0, 0, 0
+    d, x, y = 0, 0, 0
     ss = set()
     for s in data:
         if s[0] == "L":
