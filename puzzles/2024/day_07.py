@@ -1,5 +1,3 @@
-
-
 def _parse(data):
     return [
         [int(t), [int(x) for x in ns.strip().split()]]
@@ -8,12 +6,17 @@ def _parse(data):
 
 
 def _f(t, a, w):
-    if len(a) == 1: return t == a[0]
-    if t % a[-1] == 0 and _f(t // a[-1], a[:-1], w): return True
-    if t > a[-1] and _f(t - a[-1], a[:-1], w): return True
+    if len(a) == 1:
+        return t == a[0]
+    if t % a[-1] == 0 and _f(t // a[-1], a[:-1], w):
+        return True
+    if t > a[-1] and _f(t - a[-1], a[:-1], w):
+        return True
     return (
-        w and str(t).endswith(str(a[-1])) and len(str(t)) > len(str(a[-1])) and
-        _f(int(str(t)[:-len(str(a[-1]))]), a[:-1], w)
+        w
+        and str(t).endswith(str(a[-1]))
+        and len(str(t)) > len(str(a[-1]))
+        and _f(int(str(t)[: -len(str(a[-1]))]), a[:-1], w)
     )
 
 

@@ -1,7 +1,5 @@
-
-
 def _parse(data):
-    return zip(*[tuple(map(int, line.split(" "*3))) for line in data])
+    return zip(*[tuple(map(int, line.split(" " * 3))) for line in data])
 
 
 def part_one(data):

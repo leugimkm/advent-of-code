@@ -1,8 +1,7 @@
-
-
 def _f(xs):
     for i in range(len(xs) - 1):
-        if not 1 <= abs(xs[i] - xs[i + 1]) <= 3: return False
+        if not 1 <= abs(xs[i] - xs[i + 1]) <= 3:
+            return False
     return xs == sorted(xs) or xs == sorted(xs, reverse=True)
 
 
@@ -12,6 +11,6 @@ def part_one(data):
 
 def part_two(data):
     return sum(
-        _f(xs) or any(_f(xs[:i] + xs[i + 1:]) for i in range(len(xs)))
+        _f(xs) or any(_f(xs[:i] + xs[i + 1 :]) for i in range(len(xs)))
         for xs in [list(map(int, s.split(" "))) for s in data]
     )

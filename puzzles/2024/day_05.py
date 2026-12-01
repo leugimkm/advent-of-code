@@ -4,16 +4,20 @@ from functools import cmp_to_key
 def _parse(data):
     t, d, w = [], {}, True
     for s in data:
-        if not s: w = False; continue
-        if w: x, y = map(int, s.split("|")); d.update({(x, y): -1, (y, x): 1})
-        else: t.append(list(map(int, s.split(","))))
+        if not s:
+            w = False
+            continue
+        if w:
+            x, y = map(int, s.split("|"))
+            d.update({(x, y): -1, (y, x): 1})
+        else:
+            t.append(list(map(int, s.split(","))))
     return d, t
 
 
 def _f(v, d):
     return not any(
-        d.get((v[i], v[j]), 0) == 1
-        for i in range(len(v)) for j in range(i + 1, len(v))
+        d.get((v[i], v[j]), 0) == 1 for i in range(len(v)) for j in range(i + 1, len(v))
     )
 
 
@@ -26,5 +30,6 @@ def part_two(data):
     d, ss = _parse(data)
     return sum(
         sorted(s, key=cmp_to_key(lambda x, y: d.get((x, y), 0)))[len(s) // 2]
-        for s in ss if not _f(s, d)
+        for s in ss
+        if not _f(s, d)
     )

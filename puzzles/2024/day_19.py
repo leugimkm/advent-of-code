@@ -1,4 +1,4 @@
-from functools import lru_cache
+from functools import cache
 
 
 def _parse(d):
@@ -6,14 +6,16 @@ def _parse(d):
     return l[0].split(", "), r
 
 
-@lru_cache(maxsize=None)
+@cache
 def f(d, p, m_):
-    if d == "": return True, 1
+    if d == "":
+        return True, 1
     t = 0
     for i in range(min(len(d), m_) + 1):
         if d[:i] in p:
             w, k = f(d[i:], p, m_)
-            if w: t += k
+            if w:
+                t += k
     return t > 0, t
 
 

@@ -1,5 +1,3 @@
-
-
 def _parse(d, w=False):
     l, k = [], []
     for s in [s.split("\n") for s in "\n".join(d).split("\n\n")]:
