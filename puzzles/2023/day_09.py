@@ -1,3 +1,4 @@
+from itertools import pairwise
 from operator import add, sub
 
 
@@ -8,7 +9,7 @@ def _parse(data):
 def _f(arr, n, op):
     if all(x == 0 for x in arr):
         return 0
-    ds = [y - x for x, y in zip(arr, arr[1:])]
+    ds = [y - x for x, y in pairwise(arr)]
     diff = _f(ds, n, op)
     return op(arr[n], diff)
 
