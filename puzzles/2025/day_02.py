@@ -10,8 +10,7 @@ def _f(n):
 def _g(n):
     s = str(n)
     return any(
-        len(s) % k == 0 and s == s[: len(s) // k] * k
-        for k in range(2, len(s) + 1)
+        len(s) % k == 0 and s == s[: len(s) // k] * k for k in range(2, len(s) + 1)
     )
 
 

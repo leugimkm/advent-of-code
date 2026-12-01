@@ -5,11 +5,13 @@ def _parse(data):
     ms = []
     for s in data:
         ps = s.split()
-        ms.append((
-            ps[0][1:-1],
-            [p for p in ps[1:] if p.startswith("(")],
-            [int(x) for x in ps[-1][1:-1].split(",")],
-        ))
+        ms.append(
+            (
+                ps[0][1:-1],
+                [p for p in ps[1:] if p.startswith("(")],
+                [int(x) for x in ps[-1][1:-1].split(",")],
+            )
+        )
     return ms
 
 

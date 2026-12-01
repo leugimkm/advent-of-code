@@ -3,10 +3,7 @@ def _parse(data):
 
 
 def part_one(data):
-    return sum(
-        (t := max(b[:-1])) * 10 + max(b[b.index(t) + 1 :])
-        for b in _parse(data)
-    )
+    return sum((t := max(b[:-1])) * 10 + max(b[b.index(t) + 1 :]) for b in _parse(data))
 
 
 def part_two(data):
