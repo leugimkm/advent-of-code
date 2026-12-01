@@ -1,4 +1,3 @@
-
 def _parse(data):
     t = []
     s = 0
@@ -21,8 +20,6 @@ def part_two(data):
 
 
 def alt_sol(filename):
-    t = [
-        sum(int(n) for n in lines.splitlines())
-        for lines in "".join(open(filename)).split("\n\n")
-    ]
+    with open(filename) as f:
+        t = [sum(int(n) for n in s.splitlines()) for s in f.read().split("\n\n")]
     return max(t), sum(sorted(t)[-3:])

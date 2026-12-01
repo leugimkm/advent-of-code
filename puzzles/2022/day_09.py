@@ -1,7 +1,5 @@
-
-
 def part_one(data):
-    v = set([(0, 0)])
+    v = {(0, 0)}
     H, T = [0, 0], [0, 0]
     for line in data:
         x, y = line.split()
@@ -18,12 +16,12 @@ def part_one(data):
                 else:
                     T[0] += 1 if _x > 0 else -1
                     T[1] += 1 if _y > 0 else -1
-            v.add(tuple(T))
+            v.add((T[0], T[1]))
     return len(v)
 
 
 def part_two(data):
-    v = set([(0, 0)])
+    v = {(0, 0)}
     R = [[0, 0] for _ in range(10)]
     for line in data:
         x, y = line.split()
@@ -43,5 +41,5 @@ def part_two(data):
                     else:
                         T[0] += 1 if _x > 0 else -1
                         T[1] += 1 if _y > 0 else -1
-            v.add(tuple(R[-1]))
+            v.add((R[-1][0], R[-1][1]))
     return len(v)

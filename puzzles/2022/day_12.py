@@ -1,5 +1,3 @@
-
-
 def neighbor(x, y, h, w):
     for i, j in (
         (x - 1, y),
@@ -25,14 +23,15 @@ def part_one(data):
         for j in range(W):
             if t[i][j] == "S":
                 q.append((0, i, j))
+                seen.add((i, j))
     for m, x, y in q:
         if t[x][y] == "E":
-            break
+            return m
         for i, j in neighbor(x, y, H, W):
-                if is_valid(t[x][y], t[i][j]) and (i, j) not in seen:
-                    seen.add((i, j))
-                    q.append((m + 1, i, j))
-    return m
+            if is_valid(t[x][y], t[i][j]) and (i, j) not in seen:
+                seen.add((i, j))
+                q.append((m + 1, i, j))
+    return -1
 
 
 def part_two(data):
@@ -45,11 +44,12 @@ def part_two(data):
         for j in range(W):
             if t[i][j] in "Sa":
                 q.append((0, i, j))
+                seen.add((i, j))
     for m, x, y in q:
         if t[x][y] == "E":
-            break
+            return m
         for i, j in neighbor(x, y, H, W):
-                if is_valid(t[x][y], t[i][j]) and (i, j) not in seen:
-                    seen.add((i, j))
-                    q.append((m + 1, i, j))
-    return m
+            if is_valid(t[x][y], t[i][j]) and (i, j) not in seen:
+                seen.add((i, j))
+                q.append((m + 1, i, j))
+    return -1

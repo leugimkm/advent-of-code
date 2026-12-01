@@ -1,7 +1,5 @@
-
-
 def _parse(data):
-    return [[int(x)  for x in line] for line in data]
+    return [[int(x) for x in line] for line in data]
 
 
 def part_one(data):
@@ -12,9 +10,9 @@ def part_one(data):
             m = t[i][j]
             if (
                 all(t[i][x] < m for x in range(j))
-                or all(t[i][x] < m for x in range(j+1, len(t[i])))
+                or all(t[i][x] < m for x in range(j + 1, len(t[i])))
                 or all(t[x][j] < m for x in range(i))
-                or all(t[x][j] < m for x in range(i+1, len(t)))
+                or all(t[x][j] < m for x in range(i + 1, len(t)))
             ):
                 k += 1
     return k

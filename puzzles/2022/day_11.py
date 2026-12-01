@@ -1,5 +1,3 @@
-
-
 def _prev(data):
     t, tmp = [], []
     for row in data:

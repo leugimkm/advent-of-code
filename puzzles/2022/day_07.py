@@ -1,21 +1,23 @@
-
-
 def _parse(data):
     pwd, d = [], {}
     for line in data:
         if line.startswith("$ cd"):
-            _, _, dir_, = line.split()
+            (
+                _,
+                _,
+                dir_,
+            ) = line.split()
             if ".." not in dir_:
                 pwd.append(dir_)
                 d["/".join(pwd)] = 0
             else:
                 pwd.pop()
-        elif line.startswith("$") or line.startswith("dir"):
+        elif line.startswith(("$", "dir")):
             continue
         else:
             s, _ = line.split()
             for i, dir_ in enumerate(pwd):
-                d["/".join(pwd[:i+1])] += int(s)
+                d["/".join(pwd[: i + 1])] += int(s)
     return d
 
 

@@ -1,5 +1,3 @@
-
-
 def _parse(data):
     return [line.split() for line in data]
 

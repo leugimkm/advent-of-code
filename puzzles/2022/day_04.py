@@ -1,11 +1,9 @@
-
-
 def _f(s):
     return tuple(map(int, s.split("-")))
 
 
 def _g(a, b):
-    return set(range(a, b+1))
+    return set(range(a, b + 1))
 
 
 def _h(s):
@@ -27,5 +25,5 @@ def part_two(data):
     for line in data:
         x, y = _h(line)
         if x.intersection(y):
-            k += 1 
+            k += 1
     return k

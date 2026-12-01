@@ -1,5 +1,3 @@
-
-
 def _parse_one(data):
     t, tmp = [], []
     for row in data:
@@ -46,7 +44,7 @@ def part_two(data):
     data = _parse_two(data)
     idx2, idx6 = 1, 2
     for p in data:
-        if f(p, [[2]]) < 0:
+        if _f(p, [[2]]) < 0:
             idx2 += 1
             idx6 += 1
         elif _f(p, [[6]]) < 0:
