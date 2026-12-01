@@ -1,0 +1,1 @@
+- [Day 01: ](readmes/01.md) ([view solution](day_01.py))
