@@ -1,1 +1,5 @@
-- [Day 01: ](readmes/01.md) ([view solution](day_01.py))
+# Table of Content
+
+## 2026
+
+- [Day 01: Dusty Shed](readmes/01.md) ([view solution](day_01.py))
