@@ -1,5 +1,3 @@
-
-
 def _parse(data):
     return data[0]
 

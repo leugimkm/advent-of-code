@@ -1,20 +1,18 @@
-
-
 def _parse(data):
     return [list(map(int, line.split("x"))) for line in data]
 
 
 def _f(l, w, h):
-    return 2*l*w + 2*w*h + 2*h*l
+    return 2 * l * w + 2 * w * h + 2 * h * l
 
 
 def _g(l, w, h):
-    return min(l*w, w*h, h*l)
+    return min(l * w, w * h, h * l)
 
 
 def _h(xs):
     x, y = sorted(xs)[:2]
-    return x*2 + y*2
+    return x * 2 + y * 2
 
 
 def _prod(xs):

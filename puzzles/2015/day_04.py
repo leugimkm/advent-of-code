@@ -9,7 +9,7 @@ def _f(data, n, s=1):
     while True:
         ss = data + str(s)
         m = md5(ss.encode())
-        if m.hexdigest().startswith("0"*n):
+        if m.hexdigest().startswith("0" * n):
             break
         s += 1
     return s
