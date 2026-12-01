@@ -10,7 +10,7 @@ def part_one(data):
             g.add_edge(node, L)
     g.remove_edges_from(nx.minimum_edge_cut(g))
     a, b = nx.connected_components(g)
-    return (len(a) * len(b))
+    return len(a) * len(b)
 
 
 def part_two(data):

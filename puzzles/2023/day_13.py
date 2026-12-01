@@ -8,8 +8,8 @@ def _parse(data):
 def _f(d):
     for r in range(1, len(d)):
         a = d[:r][::-1]
-        b = d[r:]   
-        if a[:len(b)] == b[:len(a)]:
+        b = d[r:]
+        if a[: len(b)] == b[: len(a)]:
             return r
     return 0
 
@@ -18,9 +18,9 @@ def _g(d):
     for r in range(1, len(d)):
         a = d[:r][::-1]
         b = d[r:]
-        if (sum(sum(
-            0 if a == b else 1 for a, b in zip(x, y))
-            for x, y in zip(a, b)) == 1
+        if (
+            sum(sum(0 if a == b else 1 for a, b in zip(x, y)) for x, y in zip(a, b))
+            == 1
         ):
             return r
     return 0

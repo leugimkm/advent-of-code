@@ -1,10 +1,8 @@
-
-
 def _parse(data):
     ss = list(map(int, data[0][7:].split()))
     t, rs = [], []
     for line in data[2:]:
-        if not line == "" and not line[0] in "sfwlth":
+        if line != "" and not line[0] in "sfwlth":
             rs.append(list(map(int, line.split())))
         if line == "":
             t.append(rs)
@@ -30,10 +28,7 @@ def part_one(data):
 
 def part_two(data):
     xs, data = _parse(data)
-    ss = [
-        (xs[i], xs[i] + xs[i + 1])
-        for i in range(0, len(xs), 2)
-    ]
+    ss = [(xs[i], xs[i] + xs[i + 1]) for i in range(0, len(xs), 2)]
     for line in data:
         t = []
         while len(ss) > 0:

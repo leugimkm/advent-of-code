@@ -1,5 +1,3 @@
-
-
 def _parse(data):
     return [[s for s in line if s.isdigit()] for line in data]
 
@@ -18,6 +16,6 @@ def part_two(data):
                 d.append(s)
             for j, v in enumerate(ns.split()):
                 if line[i:].startswith(v):
-                    d.append(str(j+1))
+                    d.append(str(j + 1))
         r += int(d[0] + d[-1])
     return r

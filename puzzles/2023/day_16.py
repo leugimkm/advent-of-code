@@ -82,4 +82,3 @@ def part_two(data):
         t = max(t, _g(data, -1, c, 1, 0))
         t = max(t, _g(data, len(data), c, -1, 0))
     return t
-

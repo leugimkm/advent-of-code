@@ -3,8 +3,7 @@ from collections import deque
 
 def _parse(data):
     return next(
-        (r, c) for r, row in enumerate(data)
-        for c, ch in enumerate(row) if ch == "S"
+        (r, c) for r, row in enumerate(data) for c, ch in enumerate(row) if ch == "S"
     )
 
 
@@ -18,10 +17,14 @@ def _f(data, sr, sc, ss):
             ans.add((r, c))
         if s == 0:
             continue
-        for nr, nc in [(r + 1, c), (r - 1, c), (r, c + 1), (r, c -1)]:
+        for nr, nc in [(r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1)]:
             if (
-                nr < 0 or nr >= len(data) or nc < 0 or nc >= len(data[0]) or
-                data[nr][nc] == "#" or (nr, nc) in seen
+                nr < 0
+                or nr >= len(data)
+                or nc < 0
+                or nc >= len(data[0])
+                or data[nr][nc] == "#"
+                or (nr, nc) in seen
             ):
                 continue
             seen.add((nr, nc))
@@ -59,9 +62,12 @@ def part_two(data):
     large_br = _f(data, 0, 0, size * 3 // 2 - 1)
     large_bl = _f(data, 0, size - 1, size * 3 // 2 - 1)
     return (
-        odd * odd_points +
-        even * even_points +
-        corner_t + corner_r + corner_b + corner_l +
-        (grid_width + 1) * (small_tr + small_tl + small_br + small_bl) +
-        grid_width * (large_tr + large_tl + large_br + large_bl)
+        odd * odd_points
+        + even * even_points
+        + corner_t
+        + corner_r
+        + corner_b
+        + corner_l
+        + (grid_width + 1) * (small_tr + small_tl + small_br + small_bl)
+        + grid_width * (large_tr + large_tl + large_br + large_bl)
     )

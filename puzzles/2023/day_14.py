@@ -1,10 +1,7 @@
-
-
 def _f(d, f):
     return f(
-        "#".join([
-            "".join(sorted(f(g), reverse=True)) for g in r.split("#")
-        ]) for r in f(map("".join, zip(*d)))
+        "#".join(["".join(sorted(f(g), reverse=True)) for g in r.split("#")])
+        for r in f(map("".join, zip(*d)))
     )
 
 
@@ -25,7 +22,7 @@ def part_two(data):
     seen, arr, i = {grid}, [grid], 0
     while True:
         i += 1
-        for _  in range(4):
+        for _ in range(4):
             grid = tuple(r[::-1] for r in _f(grid, tuple))
         if grid in seen:
             break

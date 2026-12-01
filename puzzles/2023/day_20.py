@@ -3,7 +3,6 @@ from collections import deque
 
 
 class Module:
-
     def __init__(self, name, type_, outputs) -> None:
         self.name = name
         self.type = type_
@@ -12,8 +11,14 @@ class Module:
 
     def __repr__(self) -> str:
         return (
-            self.name + "{type=" + self.type + ",outputs=" +
-            ",".join(self.outputs) + ",memory=" + str(self.memory) + "}"
+            self.name
+            + "{type="
+            + self.type
+            + ",outputs="
+            + ",".join(self.outputs)
+            + ",memory="
+            + str(self.memory)
+            + "}"
         )
 
 
@@ -59,11 +64,12 @@ def part_one(data):
                         q.append((module.name, x, outgoing))
             else:
                 module.memory[origin] = pulse
-                outgoing = "lo" if all(
-                    x == "hi" for x in module.memory.values()) else "hi"
+                outgoing = (
+                    "lo" if all(x == "hi" for x in module.memory.values()) else "hi"
+                )
                 for x in module.outputs:
-                    q. append((module.name, x, outgoing))
-    return (lo * hi)
+                    q.append((module.name, x, outgoing))
+    return lo * hi
 
 
 def part_two(data):
@@ -99,7 +105,8 @@ def part_two(data):
                         q.append((module.name, x, outgoing))
             else:
                 module.memory[origin] = pulse
-                outgoing = "lo" if all(
-                    x == "hi" for x in module.memory.values()) else "hi"
+                outgoing = (
+                    "lo" if all(x == "hi" for x in module.memory.values()) else "hi"
+                )
                 for x in module.outputs:
-                    q. append((module.name, x, outgoing))
+                    q.append((module.name, x, outgoing))

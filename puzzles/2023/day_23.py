@@ -1,5 +1,3 @@
-
-
 def _parse(data):
     start = (0, data[0].index("."))
     end = (len(data) - 1, data[-1].index("."))
@@ -9,11 +7,8 @@ def _parse(data):
             if ch == "#":
                 continue
             neighbors = 0
-            for nr, nc in [(r-1, c), (r+1, c), (r, c-1), (r, c+1)]:
-                if (
-                    0 <= nr < len(data) and 0 <= len(data[0]) and
-                    data[nr][nc] != "#"
-                ):
+            for nr, nc in [(r - 1, c), (r + 1, c), (r, c - 1), (r, c + 1)]:
+                if 0 <= nr < len(data) and 0 <= len(data[0]) and data[nr][nc] != "#":
                     neighbors += 1
             if neighbors >= 3:
                 points.append((r, c))
@@ -45,10 +40,12 @@ def _f(data, points, graph, condition):
                 nr = r + dr
                 nc = c + dc
                 if (
-                    0 <= nr < len(data) and 0 <= nc < len(data[0]) and
-                    data[nr][nc] != "#" and (nr, nc) not in seen
+                    0 <= nr < len(data)
+                    and 0 <= nc < len(data[0])
+                    and data[nr][nc] != "#"
+                    and (nr, nc) not in seen
                 ):
-                    stack.append((n+1, nr, nc))
+                    stack.append((n + 1, nr, nc))
                     seen.add((nr, nc))
     seen = set()
     return graph
@@ -71,4 +68,3 @@ def part_two(data):
     (start, end), points, graph = _parse(data)
     condition = lambda x, y: [(-1, 0), (1, 0), (0, -1), (0, 1)]
     return dfs(start, end, set(), _f(data, points, graph, condition))
-

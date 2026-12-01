@@ -1,5 +1,3 @@
-
-
 def _parse(data):
     return data[0].split(",")
 
@@ -40,4 +38,3 @@ def part_two(data):
         for len_s, ll in enumerate(b, 1):
             total += bn * len_s * focal[ll]
     return total
-

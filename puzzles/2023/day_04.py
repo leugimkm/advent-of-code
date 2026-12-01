@@ -1,5 +1,3 @@
-
-
 def _f(x, y):
     return len([v for v in x if v in y])
 
@@ -14,7 +12,7 @@ def _parse(data):
 
 
 def part_one(data):
-    d = {k: 2**(k-1) for k in range(1, 11)}
+    d = {k: 2 ** (k - 1) for k in range(1, 11)}
     t = [_f(x, y) for x, y in _parse(data)]
     return sum(d[x] for x in t if x != 0)
 

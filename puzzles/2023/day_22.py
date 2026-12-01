@@ -8,10 +8,7 @@ def _parse(data):
 
 
 def _f(a, b):
-    return (
-        max(a[0], b[0]) <= min(a[3], b[3]) and
-        max(a[1], b[1]) <= min(a[4], b[4])
-    )
+    return max(a[0], b[0]) <= min(a[3], b[3]) and max(a[1], b[1]) <= min(a[4], b[4])
 
 
 def _g(bs):

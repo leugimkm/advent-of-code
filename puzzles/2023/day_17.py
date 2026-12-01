@@ -1,4 +1,4 @@
-from heapq import heappush, heappop
+from heapq import heappop, heappush
 
 T = [(0, 1), (1, 0), (0, -1), (-1, 0)]
 

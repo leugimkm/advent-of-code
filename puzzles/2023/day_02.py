@@ -1,5 +1,3 @@
-
-
 def _parse(data):
     r = []
     for line in data:
@@ -20,10 +18,11 @@ def part_one(data):
     data = _parse(data)
     for i, gs in enumerate(data, 1):
         for g in gs:
-            for k in g.keys():
+            for k in g:
                 if g[k] > d[k]:
                     neg.append(i)
-    return (i*(i + 1) // 2) - sum(set(neg))
+    n = len(data)
+    return (n * (n + 1) // 2) - sum(set(neg))
 
 
 def part_two(data):
@@ -33,9 +32,8 @@ def part_two(data):
         p = 1
         m = {"red": 0, "green": 0, "blue": 0}
         for g in gs:
-            for k in g.keys():
-                if g[k] > m[k]:
-                    m[k] = g[k]
+            for k in g:
+                m[k] = max(m[k], g[k])
         for x in m.values():
             p *= x
         r.append(p)

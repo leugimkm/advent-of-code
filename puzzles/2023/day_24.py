@@ -2,7 +2,6 @@ import sympy
 
 
 class H:
-
     def __init__(self, sx, sy, sz, vx, vy, vz):
         self.sx = sx
         self.sy = sy
@@ -35,8 +34,8 @@ def part_one(data):
             y = (c2 * a1 - c1 * a2) / (a1 * b2 - a2 * b1)
             if 2e14 <= x <= 4e14 and 2e14 <= y <= 4e14:
                 if all(
-                    (x - hs.sx) * hs.vx >= 0 and
-                    (y - hs.sy) * hs.vy >= 0 for hs in (hs1, hs2)
+                    (x - hs.sx) * hs.vx >= 0 and (y - hs.sy) * hs.vy >= 0
+                    for hs in (hs1, hs2)
                 ):
                     t += 1
     return t
@@ -52,8 +51,7 @@ def part_two(data):
         if i < 2:
             continue
         ans = [
-            soln for soln in sympy.solve(eq)
-            if all(x % 1 == 0 for x in soln.values())
+            soln for soln in sympy.solve(eq) if all(x % 1 == 0 for x in soln.values())
         ]
         if len(ans) == 1:
             break

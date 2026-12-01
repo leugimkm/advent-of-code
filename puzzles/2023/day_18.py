@@ -1,4 +1,3 @@
-
 T = {"U": (-1, 0), "D": (1, 0), "L": (0, -1), "R": (0, 1)}
 
 
@@ -30,9 +29,12 @@ def _g(data):
 
 
 def _h(p, b):
-    A = abs(sum(
-        p[i][0] * (p[i-1][1] - p[(i+1) % len(p)][1]) for i in range(len(p))
-    )) // 2
+    A = (
+        abs(
+            sum(p[i][0] * (p[i - 1][1] - p[(i + 1) % len(p)][1]) for i in range(len(p)))
+        )
+        // 2
+    )
     return (A - b // 2 + 1) + b
 
 

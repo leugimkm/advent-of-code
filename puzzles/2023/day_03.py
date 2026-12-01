@@ -1,11 +1,5 @@
-
-
 def _f(x, y, d):
-    return (
-        x < 0 or x >= len(d) or
-        y < 0 or y >= len(d[x]) or
-        not d[x][y].isdigit()
-    )
+    return x < 0 or x >= len(d) or y < 0 or y >= len(d[x]) or not d[x][y].isdigit()
 
 
 def _g(a, b, d, ss):
@@ -16,7 +10,6 @@ def _g(a, b, d, ss):
             while y > 0 and d[x][y - 1].isdigit():
                 y -= 1
             ss.add((x, y))
-    return
 
 
 def _h(ss, d):
@@ -36,7 +29,7 @@ def part_one(data):
         for j, ch in enumerate(row):
             if ch.isdigit() or ch == ".":
                 continue
-            _g(range(i - 1, i + 2), range(j -1, j + 2), data, ss)
+            _g(range(i - 1, i + 2), range(j - 1, j + 2), data, ss)
     return sum(_h(ss, data))
 
 
