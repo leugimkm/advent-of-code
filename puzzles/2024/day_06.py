@@ -1,8 +1,7 @@
 def _f(m):
-    for r in range(len(m)):
-        for c in range(len(m[0])):
-            if m[r][c] == "^":
-                return r, c
+    return next(
+        (r, c) for r, row in enumerate(m) for c, ch in enumerate(row) if ch == "^"
+    )
 
 
 def _g(g, r, c):
@@ -28,7 +27,7 @@ def _h(g, r, c):
 
 
 def part_one(data):
-    return len(set((r, c) for r, c, *_ in _g(data, *_f(data))))
+    return len({(r, c) for r, c, *_ in _g(data, *_f(data))})
 
 
 def part_two(data):

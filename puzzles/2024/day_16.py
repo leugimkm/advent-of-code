@@ -3,9 +3,9 @@ from collections import deque
 
 
 def f(g):
-    return [(r, c) for r in range(len(g)) for c in range(len(g[0])) if g[r][c] == "S"][
-        0
-    ]
+    return next(
+        (r, c) for r, row in enumerate(g) for c, ch in enumerate(row) if ch == "S"
+    )
 
 
 def h(d, w=True):

@@ -7,9 +7,9 @@ def _parse(d, w=False):
 
 
 def f(g):
-    return [(r, c) for r in range(len(g)) for c in range(len(g[0])) if g[r][c] == "@"][
-        0
-    ]
+    return next(
+        (r, c) for r, row in enumerate(g) for c, ch in enumerate(row) if ch == "@"
+    )
 
 
 def h(g, s):

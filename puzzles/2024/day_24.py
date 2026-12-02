@@ -1,3 +1,6 @@
+from itertools import combinations
+
+
 def _parse(d):
     t, d_ = [s.split("\n") for s in "\n".join(d).split("\n\n")]
     return {x: int(y) for x, y in (s.split(": ") for s in t)}, {
@@ -72,6 +75,15 @@ def pr(f):
     return next((i for i in range(len(f)) if not vz(mw("z", i), i, f)), len(f))
 
 
+def fs(f, bl):
+    for x, y in combinations(f, 2):
+        f[x], f[y] = f[y], f[x]
+        if pr(f) > bl:
+            return x, y
+        f[x], f[y] = f[y], f[x]
+    raise ValueError
+
+
 def part_one(d):
     k, f = _parse(d)
     z, i = [], 0
@@ -89,16 +101,6 @@ def part_two(data):
     sw = []
     for _ in range(4):
         bl = pr(f)
-        for x in f:
-            for y in f:
-                if x == y:
-                    continue
-                f[x], f[y] = f[y], f[x]
-                if pr(f) > bl:
-                    break
-                f[x], f[y] = f[y], f[x]
-            else:
-                continue
-            break
-        sw += [x, y]
+        x, y = fs(f, bl)
+        sw.extend([x, y])
     return ",".join(sorted(sw))

@@ -1,7 +1,11 @@
-def f(d, cs={}):
-    for x, y in map(lambda s: s.strip().split("-"), d):
-        cs.setdefault(x, set()).add(y)
-        cs.setdefault(y, set()).add(x)
+from collections import defaultdict
+
+
+def f(d):
+    cs = defaultdict(set)
+    for x, y in (s.strip().split("-") for s in d):
+        cs[x].add(y)
+        cs[y].add(x)
     return cs
 
 

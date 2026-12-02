@@ -1,18 +1,20 @@
+from math import prod
 from re import findall
 
 
+def _h(d):
+    return [tuple(map(int, findall(r"-?\d+", s))) for s in d]
+
+
 def f(d, w=11, h=7, k=100):
-    r = [
-        ((px + vx * k) % w, (py + vy * k) % h)
-        for px, py, vx, vy in [tuple(map(int, findall(r"-?\d+", s))) for s in d]
-    ]
+    r = [((px + vx * k) % w, (py + vy * k) % h) for px, py, vx, vy in _h(d)]
     q = [0] * 4
     mw = (w - 1) // 2
     mh = (h - 1) // 2
     for px, py in r:
         if px != mw and py != mh:
             q[(px > mw) * 2 + (py > mh)] += 1
-    return q[0] * q[1] * q[2] * q[3]
+    return prod(q)
 
 
 def part_one(data, w=101, h=103):
@@ -24,10 +26,9 @@ def part_two(data, w=101, h=103):
 
 
 def g(d):
+    s = set()
     for i in range(1, int(1e5)):
-        s = set()
-        for x, y, vx, vy in [tuple(map(int, findall(r"-?\d+", s))) for s in d]:
-            s.add(((x + i * vx) % 101, (y + i * vy) % 103))
+        s = {((x + i * vx) % 101, (y + i * vy) % 103) for x, y, vx, vy in _h(d)}
         if len(s) == len(d):
             break
     print(

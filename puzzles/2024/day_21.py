@@ -13,12 +13,12 @@ def f(k):
         },
         {},
     )
-    for x in p:
+    for x, xv in p.items():
         for y in p:
             if x == y:
                 s[(x, y)] = ["A"]
                 continue
-            ps, q, o = [], deque([(p[x], "")]), float("inf")
+            ps, q, o = [], deque([(xv, "")]), float("inf")
             while q:
                 (r, c), m = q.popleft()
                 for nr, nc, nm in [
