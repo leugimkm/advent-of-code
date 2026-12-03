@@ -2,5 +2,5 @@
 
 ## 2026
 
-- [Day 01: Dusty Shed](readmes/01.md) ([view solution](day_01.py))
-- [Day 02: Fulminating Farmland](readmes/02.md) ([view solution](day_02.py))
+- [Day 01: Dusty Shed](https://adventofcode.com/2026/day/1) ([view solution](day_01.py))
+- [Day 02: Fulminating Farmland](https://adventofcode.com/2026/day/2) ([view solution](day_02.py))
