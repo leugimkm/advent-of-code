@@ -1,36 +1,16 @@
-def part_one(data):
-    t = 0
-    for cs in data:
-        for x in range(1, len(cs) + 1):
-            w = True
-            S = {i: set() for i in range(x)}
-            for i in range(len(cs)):
-                S[i % x].add(cs[i])
-            for v in S.values():
-                v.discard("?")
-                if len(v) > 1:
-                    w = False
-            if w:
-                t += x
-                break
+def _f(cs):
+    for x in range(1, len(cs) + 1):
+        S = {i: set() for i in range(x)}
+        for i, c in enumerate(cs):
+            S[i % x].add(c)
+        if all(len(v - {"?"}) <= 1 for v in S.values()):
+            return x
+    return 0
 
-    return t
+
+def part_one(data):
+    return sum(_f(cs) for cs in data)
 
 
 def part_two(data):
-    t = 0
-    cs = "".join(data)
-    for x in range(1, len(cs) + 1):
-        w = True
-        S = {i: set() for i in range(x)}
-        for i in range(len(cs)):
-            S[i % x].add(cs[i])
-        for v in S.values():
-            v.discard("?")
-            if len(v) > 1:
-                w = False
-        if w:
-            t += x
-            break
-
-    return t
+    return _f("".join(data))
