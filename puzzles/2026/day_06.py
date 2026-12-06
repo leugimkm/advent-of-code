@@ -1,13 +1,10 @@
-from collections import deque
-
-
-def _f(g, s):
-    Q, D = deque([(0, s)]), {}
-    while Q:
-        d, u = Q.popleft()
-        if u not in D:
-            D[u] = d
-            Q.extend((d + 1, v) for v in g[u])
+def _f(G, s):
+    Q, D = [s], {s: 0}
+    for u in Q:
+        for v in G[u]:
+            if v not in D:
+                D[v] = D[u] + 1
+                Q.append(v)
     return D
 
 
@@ -25,14 +22,14 @@ def _parse(data):
     for s in data:
         u, vs = s.split("-")
         for v in vs.split(","):
-            G.setdefault(u, set()).add(v)
-            G.setdefault(v, set()).add(u)
+            for a, b in ((u, v), (v, u)):
+                G.setdefault(a, set()).add(b)
     return G, [_f(G, u) for u, vs in G.items() if len(vs) == 2]
 
 
 def part_one(data):
     G, ds = _parse(data)
-    return next(u for u in G if all(d[u] == ds[0][u] for d in ds))
+    return next(u for u in G if len({d[u] for d in ds}) == 1)
 
 
 def part_two(data):
@@ -43,5 +40,4 @@ def part_two(data):
         else ({"1": (11, 20), "2": (10, 22), "3": (12, 20)}, "7")
     )
     cs = [_g([(p, d[k]) for k, p in C.items()]) for d in ds]
-    x, y = _g([(c, d[t]) for c, d in zip(cs, ds)])
-    return f"{x},{y}"
+    return "{},{}".format(*_g([(c, d[t]) for c, d in zip(cs, ds)]))
