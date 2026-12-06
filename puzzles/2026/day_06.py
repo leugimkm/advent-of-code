@@ -1,10 +1,7 @@
 def _f(G, s):
     Q, D = [s], {s: 0}
     for u in Q:
-        for v in G[u]:
-            if v not in D:
-                D[v] = D[u] + 1
-                Q.append(v)
+        Q += [v for v in G[u] if v not in D and not D.update({v: D[u] + 1})]
     return D
 
 
@@ -22,8 +19,8 @@ def _parse(data):
     for s in data:
         u, vs = s.split("-")
         for v in vs.split(","):
-            for a, b in ((u, v), (v, u)):
-                G.setdefault(a, set()).add(b)
+            G.setdefault(u, set()).add(v)
+            G.setdefault(v, set()).add(u)
     return G, [_f(G, u) for u, vs in G.items() if len(vs) == 2]
 
 
