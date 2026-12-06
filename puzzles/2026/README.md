@@ -6,3 +6,4 @@
 - [Day 02: Fulminating Farmland](https://adventofcode.com/2026/day/2) ([view solution](day_02.py))
 - [Day 03: Foggy Forest](https://adventofcode.com/2026/day/3) ([view solution](day_03.py))
 - [Day 04: Perilous Pier](https://adventofcode.com/2026/day/4) ([view solution](day_04.py))
+- [Day 05: Rhythmic Factory](https://adventofcode.com/2026/day/5) ([view solution](day_05.py))
