@@ -10,3 +10,4 @@
 - [Day 06: Obscured Airfield](https://adventofcode.com/2026/day/6) ([view solution](day_06.py))
 - [Day 07: Lava Flows](https://adventofcode.com/2026/day/7) ([view solution](day_07.py))
 - [Day 08: Word Pass](https://adventofcode.com/2026/day/8) ([view solution](day_08.py))
+- [Day 09: Peaceful Parlor](https://adventofcode.com/2026/day/9) ([view solution](day_09.py))
