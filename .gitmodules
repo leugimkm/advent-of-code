@@ -1,3 +1,5 @@
 [submodule "data"]
 	path = data
 	url = https://github.com/leugimkm/advent-of-code-data.git
+[submodules "data"]
+	branch = main

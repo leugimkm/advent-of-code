@@ -1,0 +1,17 @@
+[push]
+	recurseSubmodules = on-demand
+
+[submodule]
+	recurse = true
+
+[alias]
+	aoc-save = "!f() { \
+		msg=\"${1:-update}\"; \
+		if [ -n \"$(git -C data status --porcelain)\" ]; then \
+			git -C data add . && git -C data commit -m \"$msg\" || exit 1; \
+		fi; \
+		if [ -n \"$(git status --porcelain)\" ]; then \
+			git add . && git commit -m \"$msg\" || exit 1; \
+		fi; \
+		git push; \
+	}; f"
