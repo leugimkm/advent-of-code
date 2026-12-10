@@ -15,16 +15,16 @@ requires-dist = [{ name = "aoki", specifier = ">=0.1.0" }]
 
 [[package]]
 name = "aoki"
-version = "0.1.1"
+version = "0.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
     { name = "markdownify" },
     { name = "python-dotenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/58/7c/bbd3b689c488c3457e347ee8523b82d8cd14890d5a9a5f865ab58c3c6c9d/aoki-0.1.1.tar.gz", hash = "sha256:e15235fad0e3020963a070997cfd404c031ec76e104912293a275764f5539599", size = 15474, upload-time = "2026-12-09T18:53:50.541Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/89/02/5644bfb2201e57f1f9a1f630384893c723889a7046e79970196be3b8b123/aoki-0.1.2.tar.gz", hash = "sha256:f4f410725a178f1e52eaf247debaa38ff149da5b4a99c67fed28cb4dc63a2c21", size = 16202, upload-time = "2026-12-10T01:08:16.028Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/db/58/7bca0fffbe1cc7b2f52e945eb99524bc3bc5f7ac3f55336c51b69c5540b9/aoki-0.1.1-py3-none-any.whl", hash = "sha256:30c8a71d8ddb4064408143de58660d6fa7699c388e386ce901d53359605a905b", size = 18817, upload-time = "2026-12-09T18:53:49.453Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/9a/6a250e2c17b3b34375931bdaaa0674cf40b869a37585b1b9161f8490d084/aoki-0.1.2-py3-none-any.whl", hash = "sha256:5ad162812d644fa9babc4a4d5d2a0d5a12ceb9930bed404f3a38402f21a9e424", size = 19560, upload-time = "2026-12-10T01:08:14.853Z" },
 ]
 
 [[package]]
