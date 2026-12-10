@@ -59,7 +59,7 @@ Run `aoki --help` for the complete command reference.
 │   │   ├── readmes/
 │   │   └── samples/
 │   └── tests/
-└── puzzles/
+└── solutions/
     └── <YYYY>/
         ├── day_<DD>.py
         └── README.md
@@ -81,17 +81,17 @@ Run `aoki --help` for the complete command reference.
 
 Explore the solutions organized by year:
 
-- [AOC-2015](puzzles/2015/README.md)
-- [AOC-2016](puzzles/2016/README.md)
-- [AOC-2017](puzzles/2017/README.md)
-- [AOC-2018](puzzles/2018/README.md)
-- [AOC-2019](puzzles/2019/README.md)
-- [AOC-2020](puzzles/2020/README.md)
-- [AOC-2021](puzzles/2021/README.md)
-- [AOC-2022](puzzles/2022/README.md)
-- [AOC-2023](puzzles/2023/README.md)
-- [AOC-2024](puzzles/2024/README.md)
-- [AOC-2025](puzzles/2025/README.md)
-- [AOC-2026](puzzles/2026/README.md)
+- [AOC-2015](solutions/2015/README.md)
+- [AOC-2016](solutions/2016/README.md)
+- [AOC-2017](solutions/2017/README.md)
+- [AOC-2018](solutions/2018/README.md)
+- [AOC-2019](solutions/2019/README.md)
+- [AOC-2020](solutions/2020/README.md)
+- [AOC-2021](solutions/2021/README.md)
+- [AOC-2022](solutions/2022/README.md)
+- [AOC-2023](solutions/2023/README.md)
+- [AOC-2024](solutions/2024/README.md)
+- [AOC-2025](solutions/2025/README.md)
+- [AOC-2026](solutions/2026/README.md)
 
 <!-- AOC:TOC:END -->
