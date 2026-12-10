@@ -76,7 +76,6 @@ Run `aoki --help` for the complete command reference.
 > Keep `.env` private and never commit your `AOC_COOKIE`.
 
 <!-- AOC:TOC:START -->
-
 ## Table of Contents
 
 Explore the solutions organized by year:
@@ -93,5 +92,4 @@ Explore the solutions organized by year:
 - [AOC-2024](solutions/2024/README.md)
 - [AOC-2025](solutions/2025/README.md)
 - [AOC-2026](solutions/2026/README.md)
-
 <!-- AOC:TOC:END -->
